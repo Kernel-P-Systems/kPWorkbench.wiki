@@ -1,4 +1,4 @@
-Refereed Journal Papers 
+## Refereed Journal Papers 
 
 S. Konur, M. Gheorghe, C. Dragomir, F. Ipate and N. Krasnogor. Conventional Verification for Unconvential Computing: A Genetic XOR Gate Example. Fundamenta Informaticae, 2014. To Appear.
 
@@ -6,11 +6,11 @@ S. Konur, M. Gheorghe, C. Dragomir, F. Ipate and N. Krasnogor. Conventional Veri
 
 M. Gheorghe, F. Ipate, R. Lefticaru, M. J. Pérez-Jiménez, A. Turcanu, L. Valencia Cabrera, M. García-Quismondo and L. Mierla. 3-Col problem modelling using simple kernel P systems. International Journal of Computer Mathematics, 90 (4): 816 - 830, 2013. 
 
- 
 
- 
 
-Books 
+
+
+## Books 
 
 P. Frisco, M. Gheorghe and M.J. Perez-Jimenez (eds.) Applications of Membrane Computing in Systems and Synthetic Biology, Springer, 2014.
 
@@ -18,7 +18,7 @@ P. Frisco, M. Gheorghe and M.J. Perez-Jimenez (eds.) Applications of Membrane Co
 
  
 
-Book Chapters
+## Book Chapters
 
 J. Blakes, J. Twycross, S. Konur, F. J. Romero-Campero, N. Krasnogor and M. Gheorghe. Infobiotics Workbech: A P systems based tool for systems and synthetic biology. Applications of Membrane Computing in Systems and Synthetic Biology, Springer, 7, pp. 1-41, 2014.
 
@@ -30,7 +30,7 @@ A. Turcanu, L. Mierla, F. Ipate, A. Stefanescu, H. Bai, M. Holcombe and S. Coakl
 
  
 
-Refereed Conference and Workshop Papers 
+## Refereed Conference and Workshop Papers 
 
 M. Bakir, I. Niculescu, L. Mierla, S. Konur and Florentin Ipate. Modeling and Analysis of Biological Systems using Kernel P Systems. The 15th International Conference on Membrane Computing (CMC 2014),  2014. Accepted.  
 
