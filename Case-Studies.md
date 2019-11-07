@@ -14,7 +14,7 @@ The Pulse Generator is a synthetic biology system. It is composed of two types o
 
 Sender cells synthesize the signalling molecule 3OC6-HSL (AHL) through the enzyme LuxI, expressed under the constitutive expression of the promoter PLtetO1. Pulsing cells express GFP under the regulation of the PluxPR promoter, activated by the LuxR_3OC6_2 complex. The LuxR protein is expressed under the control of the PluxL promoter. The GFP production is repressed by the transcription factor CI, codified under the regulation of the promoter PluxR that is activated upon binding of the transcription factor LuxR_3OC6_2. 
 
-Download the kPLingua model for 1 sender, 3 pulsing cells [here](https://github.com/Kernel-P-Systems/kPWorkbench/blob/master/_wiki/pulseGeneratorModel(1S3P).kpl).
+Download the kPLingua model for 1 sender, 10 pulsing cells [here](https://github.com/Kernel-P-Systems/kPWorkbench/blob/master/_wiki/pulseGeneratorModel.kpl).
 
 
 
@@ -22,9 +22,7 @@ Download the kPLingua model for 1 sender, 3 pulsing cells [here](https://github.
 
 In a recent paper, Agent-Based Simulation of Kernel P Systems with Division Rules Using FLAME, the Subset sum problem was considered in a comparative case study between kPWorkbench models simulation and their FLAME counterparts.
 
-For more details, you can download: 
-
-- The paper and conference presentation.  
+For more details, you can download:  
 
 - The [archive](https://github.com/Kernel-P-Systems/kPWorkbench/blob/master/_wiki/KPL_files.zip) with the kP-Lingua models for Subset sum problem.
 
