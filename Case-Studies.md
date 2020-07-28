@@ -35,3 +35,10 @@ For more details, you can download:
 ## Modelling and validating a cruise control system for an electric bike
 
 In a recently submitted paper, Modelling and Validating an Engineering Application in Kernel P Systems, a kernel P system model was designed and used for modelling and validating a cruise control system for an electric bike. For more details you can download an [archive](https://github.com/Kernel-P-Systems/kPWorkbench/blob/master/_wiki/ebike.zip) with the kP-Lingua model, kP-Query file, the NuSMV translation and result of the verification. 
+
+## Simulation and verification of spiking neural P systems 
+
+Spiking Neural P Systems (SN P systems, for short) are a particular class of P Systems abstracting ideas from neurobiology.
+In a recently submitted paper, we present a methodology that maps some classes of SN P systems to equivalent kernel
+P systems, which allows analysing SN P systems dynamics using the kPWORKBENCH tool.  We illustrate the applicability of our
+approach in some case studies, including an example system from synthetic biology.  For more details you can download an [archive](https://github.com/Kernel-P-Systems/kPWorkbench/blob/master/_wiki/ebike.zip) with the corresponding kP-Lingua models, the NuSMV translation files and the result of the properties verification. 
