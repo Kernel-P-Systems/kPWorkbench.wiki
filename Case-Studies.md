@@ -20,7 +20,7 @@ Download the kPLingua model for 1 sender, 10 pulsing cells [here](https://github
 
 ## Simulation of Kernel P Systems Using FLAME
 
-In a recent paper, Agent-Based Simulation of Kernel P Systems with Division Rules Using FLAME, the Subset sum problem was considered in a comparative case study between kPWorkbench models simulation and their FLAME counterparts.
+In the paper [Agent-Based Simulation of Kernel P Systems with Division Rules Using FLAME](https://doi.org/10.1007/978-3-319-54072-6_18) the Subset sum problem was considered in a comparative case study between kPWorkbench models simulation and their FLAME counterparts.
 
 For more details, you can download:  
 
@@ -34,7 +34,7 @@ For more details, you can download:
 
 ## Modelling and validating a cruise control system for an electric bike
 
-In a recently submitted paper, Modelling and Validating an Engineering Application in Kernel P Systems, a kernel P system model was designed and used for modelling and validating a cruise control system for an electric bike. For more details you can download an [archive](https://github.com/Kernel-P-Systems/kPWorkbench/blob/master/_wiki/ebike.zip) with the kP-Lingua model, kP-Query file, the NuSMV translation and result of the verification. 
+In the paper [Modelling and Validating an Engineering Application in Kernel P Systems](https://doi.org/10.1007/978-3-319-73359-3_12), a kernel P system model was designed and used for modelling and validating a cruise control system for an electric bike. For more details you can download an [archive](https://github.com/Kernel-P-Systems/kPWorkbench/blob/master/_wiki/ebike.zip) with the kP-Lingua model, kP-Query file, the NuSMV translation and result of the verification. 
 
 ## Simulation and verification of spiking neural P systems 
 
