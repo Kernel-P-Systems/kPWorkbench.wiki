@@ -41,4 +41,4 @@ In the paper [Modelling and Validating an Engineering Application in Kernel P Sy
 Spiking Neural P Systems (SN P systems, for short) are a particular class of P Systems abstracting ideas from neurobiology.
 In a recently submitted paper, we present a methodology that maps some classes of SN P systems to equivalent kernel
 P systems, which allows analysing SN P systems dynamics using the kPWORKBENCH tool.  We illustrate the applicability of our
-approach in some case studies, including an example system from synthetic biology.  For more details you can download an [archive](https://github.com/Kernel-P-Systems/kPWorkbench/blob/master/resources/BICAS2020/BICAS_2020.zip) with the corresponding kP-Lingua models, the NuSMV translation files and the result of the properties verification. 
+approach in some case studies, including an example system from synthetic biology.  For more details you can download an [archive](https://github.com/Kernel-P-Systems/kPWorkbench/raw/master/resources/BICAS2020/BICAS_2020.zip) with the corresponding kP-Lingua models, the NuSMV translation files and the result of the properties verification. 
