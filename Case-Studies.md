@@ -1,3 +1,13 @@
+### Table of Contents
+
+* [Subset Sum](#subset-sum)
+* [Pulse Generator](#pulse-generator)
+* [Simulation of Kernel P Systems Using FLAME](#simulation-of-kernel-p-systems-using-flame)
+* [Modelling and validating a cruise control system for an electric bike](#modelling-and-validating-a-cruise-control-system-for-an-electric-bike)
+* [Spiking Neural P Systems Simulation and Verification](#spiking-neural-p-systems-simulation-and-verification)
+
+
+
 ## Subset Sum
 
 The Subset Sum problem is known as the following problem: a set of integers and an integer s, does any non-empty subset sum to s?  It is formally stated as follows: Given a finite set A = {a1,...,an}, of n elements, where each element ai has an associated weight, wi, and a constant k ∈ N, it is requested to determine whether or not there exists a subset B ⊆ A such that w(B) = k, where w(B) = ∑ai∈Bwi.
