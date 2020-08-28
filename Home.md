@@ -1,3 +1,10 @@
+## Table of Contents
+* [Case Studies](https://github.com/Kernel-P-Systems/kPWorkbench/wiki/Case-Studies)
+* [People](https://github.com/Kernel-P-Systems/kPWorkbench/wiki/People)
+* [Publications](https://github.com/Kernel-P-Systems/kPWorkbench/wiki/Publications)
+
+
+
 ![kPWorkbench](https://github.com/Kernel-P-Systems/kPWorkbench/blob/master/_wiki/logo.png)
 
 **kPWorkbench** is a software framework, developed to support the computational analysis of **kernel P systems**. The framework integrates a set of tools and translators that bridge several target specifications employed for kP system models, written in **kP-Lingua**. kPWorkbench permits _simulation _and _formal verification_ of kP system models using several simulation and verification methodologies and tools.
